@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="m0vey.png" width="100%" alt="m0vey">
+  <img src="assets/m0vey.png" width="100%" alt="m0vey">
 </p>
 
 <p align="center">
