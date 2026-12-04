@@ -5,10 +5,10 @@
 <p align="center">   Experimental research into KVM virtualization and system architecture. \</p>
 
 <p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Experimental-white?style=flat-square&logo=github](https://img.shields.io/badge/Status-Experimental-white?style=flat-square\&logo=github)" alt="Status">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Linux-black?style=flat-square&logo=linux](https://img.shields.io/badge/Platform-Linux-black?style=flat-square\&logo=linux)" alt="Platform">
-&#x20; \<img src="[https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square](https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square)" alt="KVM">
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-white?style=flat-square](https://img.shields.io/badge/License-MIT-white?style=flat-square)" alt="MIT License">
+&#x20; <img src="[https://img.shields.io/badge/Status-Experimental-white?style=flat-square&logo=github](https://img.shields.io/badge/Status-Experimental-white?style=flat-square\&logo=github)" alt="Status">
+&#x20; <img src="[https://img.shields.io/badge/Platform-Linux-black?style=flat-square&logo=linux](https://img.shields.io/badge/Platform-Linux-black?style=flat-square\&logo=linux)" alt="Platform">
+&#x20; <img src="[https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square](https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square)" alt="KVM">
+&#x20; <img src="[https://img.shields.io/badge/License-MIT-white?style=flat-square](https://img.shields.io/badge/License-MIT-white?style=flat-square)" alt="MIT License">
 \</p>
 
 ---
