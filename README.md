@@ -2,8 +2,6 @@
   <img src="m0vey.png" width="100%" alt="m0vey">
 </p>
 
-<h1 align="center">m0vey</h1>
-
 <p align="center">
   <strong>Virtualization. Privacy. Control.</strong>
 </p>
