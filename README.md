@@ -1,15 +1,23 @@
-&#x20;\<p align="center">   \<img src="assets/m0vey.png" width="100%" alt="m0vey banner"> \</p>
+<p align="center">
+  <img src="m0vey.png" width="100%" alt="m0vey banner">
+</p>
 
-<p align="center">   \<strong>Virtualization · Isolation · Privacy\</strong> \</p>
-
-<p align="center">   Experimental research into KVM virtualization and system architecture. \</p>
+<h1 align="center">m0vey</h1>
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Status-Experimental-white?style=flat-square&logo=github](https://img.shields.io/badge/Status-Experimental-white?style=flat-square\&logo=github)" alt="Status">
-&#x20; <img src="[https://img.shields.io/badge/Platform-Linux-black?style=flat-square&logo=linux](https://img.shields.io/badge/Platform-Linux-black?style=flat-square\&logo=linux)" alt="Platform">
-&#x20; <img src="[https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square](https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square)" alt="KVM">
-&#x20; <img src="[https://img.shields.io/badge/License-MIT-white?style=flat-square](https://img.shields.io/badge/License-MIT-white?style=flat-square)" alt="MIT License">
-\</p>
+  <strong>Virtualization · Isolation · Privacy</strong>
+</p>
+
+<p align="center">
+  Experimental research into KVM virtualization and system architecture.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Experimental-white?style=flat-square&logo=github" alt="Status">
+  <img src="https://img.shields.io/badge/Platform-Linux-black?style=flat-square&logo=linux" alt="Platform">
+  <img src="https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square" alt="KVM">
+  <img src="https://img.shields.io/badge/License-MIT-white?style=flat-square" alt="MIT License">
+</p>
 
 ---
 
@@ -40,6 +48,6 @@ See [`LICENSE`](LICENSE) for details.
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Designed & developed by gnurab.\</sub>
-\</p>
+<p align="center">
+  <sub>Designed &amp; developed by gnurab.</sub>
+</p>
