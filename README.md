@@ -1,86 +1,45 @@
-<p align="center">
-  <img src="assets/m0vey.png" width="100%" alt="m0vey">
-</p>
+&#x20;\<p align="center">   \<img src="assets/m0vey.png" width="100%" alt="m0vey banner"> \</p>
 
-<p align="center">
-  <strong>Virtualization. Privacy. Control.</strong>
-</p>
+\<p align="center">   \<strong>Virtualization · Isolation · Privacy\</strong> \</p>
 
-<p align="center">
-  An experimental KVM virtualization research project exploring system isolation, kernel-level telemetry and the boundaries of host privacy.
-</p>
+\<p align="center">   Experimental research into KVM virtualization and system architecture. \</p>
 
-Overview
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Status-Experimental-white?style=flat-square&logo=github](https://img.shields.io/badge/Status-Experimental-white?style=flat-square\&logo=github)" alt="Status">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Linux-black?style=flat-square&logo=linux](https://img.shields.io/badge/Platform-Linux-black?style=flat-square\&logo=linux)" alt="Platform">
+&#x20; \<img src="[https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square](https://img.shields.io/badge/Virtualization-KVM-gray?style=flat-square)" alt="KVM">
+&#x20; \<img src="[https://img.shields.io/badge/License-MIT-white?style=flat-square](https://img.shields.io/badge/License-MIT-white?style=flat-square)" alt="MIT License">
+\</p>
 
-m0vey is an experimental project focused on KVM-based virtualization and the relationship between virtual machines, host systems and kernel-level monitoring.
+---
 
-The project explores how virtualization architectures work, how system-level telemetry operates, and what privacy boundaries exist between a guest operating system and its host.
+### ◈ Overview
 
-Built around Linux KVM, the project serves as a technical research environment for studying virtualization internals and system transparency.
+**m0vey** is an experimental KVM virtualization research project focused on system architecture, isolation and privacy boundaries.
 
-Objectives
+The project explores the relationship between host environments, guest systems and low-level operating system components.
 
-Explore KVM virtualization architecture.
+### ⬡ Research Areas
 
-Study host and guest isolation.
+| Area                 | Description                |
+| :------------------- | :------------------------- |
+| `01` Virtualization  | KVM architecture           |
+| `02` Isolation       | Host and guest boundaries  |
+| `03` Kernel Research | Operating system internals |
+| `04` Privacy         | System transparency        |
 
-Understand kernel-level telemetry and monitoring.
+### ⚙ Development
 
-Investigate virtualization security boundaries.
+The project is currently experimental and under development.
 
-Examine system privacy and transparency.
+### ⚖ License
 
-Document technical findings and experiments.
+Distributed under the MIT License.
 
-Technology
+See [`LICENSE`](LICENSE) for details.
 
-Component
+---
 
-Technology
-
-Virtualization
-
-KVM
-
-Hypervisor
-
-QEMU
-
-Architecture
-
-x86_64
-
-Host environment
-
-Linux
-
-Virtualization interface
-
-Linux KVM API
-
-Technology references describe the intended research environment, not verified implementation status.
-
-Project Status
-
-Experimental / Work in Progress
-
-m0vey is under active development. Features, architecture and documentation may change as research progresses.
-
-Disclaimer
-
-This project is intended for educational purposes, virtualization research and legitimate security testing.
-
-It does not endorse unauthorized access, cheating, or violations of third-party software terms of service.
-
-Users are responsible for ensuring that their experiments comply with applicable laws and software policies.
-
-License
-
-This project is licensed under the MIT License.
-
-See LICENSE for details.
-
-<p align="center">
-  <strong>m0vey</strong><br>
-  <sub>Understand the system. Understand the boundaries.</sub>
-</p>
+\<p align="center">
+&#x20; \<sub>Designed & developed by gnurab.\</sub>
+\</p>
