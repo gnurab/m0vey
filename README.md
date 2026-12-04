@@ -2,8 +2,6 @@
   <img src="assets/m0vey.png" width="100%" alt="m0vey banner">
 </p>
 
-<h1 align="center">m0vey</h1>
-
 <p align="center">
   <strong>Virtualization · Isolation · Privacy</strong>
 </p>
@@ -38,12 +36,13 @@ The project explores the relationship between host environments, guest systems a
 
 ### ⬡ Research Areas
 
-| Area                 | Description                | Focus                                         |
-| :------------------- | :------------------------- | :-------------------------------------------- |
+| Area                 | Description                | Focus                                               |
+| :------------------- | :------------------------- | :-------------------------------------------------- |
 | `01` Virtualization  | KVM architecture           | How the hypervisor, QEMU and the guest fit together |
-| `02` Isolation       | Host and guest boundaries  | What crosses the boundary, and what should not |
-| `03` Kernel Research | Operating system internals | Kernel subsystems involved in virtualization  |
-| `04` Privacy         | System transparency        | What a system reveals about itself            |
+| `02` Isolation       | Host and guest boundaries  | What crosses the boundary, and what should not      |
+| `03` GPU Passthrough | PCI device assignment      | Handing a physical GPU to the guest via VFIO        |
+| `04` Kernel Research | Operating system internals | Kernel subsystems involved in virtualization        |
+| `05` Privacy         | System transparency        | What a system reveals about itself                  |
 
 ### ◎ Goals
 
@@ -54,11 +53,27 @@ The project explores the relationship between host environments, guest systems a
 
 ### ▣ Requirements
 
-| Component | Requirement                                      |
-| :-------- | :----------------------------------------------- |
-| OS        | Linux host                                       |
-| CPU       | Hardware virtualization support (Intel VT-x / AMD-V) |
-| Kernel    | KVM modules enabled (`kvm`, `kvm_intel` or `kvm_amd`) |
+| Component | Requirement                                             |
+| :-------- | :------------------------------------------------------ |
+| OS        | Linux host                                              |
+| CPU       | Hardware virtualization support (Intel VT-x / AMD-V)    |
+| IOMMU     | Intel VT-d / AMD-Vi, enabled in UEFI and kernel         |
+| Kernel    | KVM modules enabled (`kvm`, `kvm_intel` or `kvm_amd`)   |
+| Graphics  | At least one GPU that can be passed through (see below) |
+
+#### GPU setup
+
+m0vey relies on GPU passthrough: a physical GPU is detached from the host and handed to the guest.
+
+| Setup                | Host uses      | Guest receives | Notes                                            |
+| :------------------- | :------------- | :------------- | :----------------------------------------------- |
+| iGPU + dedicated GPU | Integrated GPU | Dedicated GPU  | Host display stays available                     |
+| Two dedicated GPUs   | Secondary GPU  | Primary GPU    | Host display stays available                     |
+| Single GPU           | —              | The only GPU   | Host display is unavailable while the guest runs |
+
+With a single GPU, the host releases the adapter when the guest starts and reclaims it when the guest shuts down. During that time the host has no graphical output and is only reachable headless, for example over SSH.
+
+#### Checks
 
 Check whether your CPU supports virtualization:
 
@@ -67,6 +82,12 @@ grep -Ec '(vmx|svm)' /proc/cpuinfo
 ```
 
 A result greater than `0` means hardware virtualization is available.
+
+Check whether IOMMU is active:
+
+```bash
+sudo dmesg | grep -iE 'iommu|dmar|amd-vi'
+```
 
 ### ⚙ Development
 
